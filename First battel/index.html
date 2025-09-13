@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+<div class="back"></div>
+<div class="mid"></div>
+<div class="front">
+  <div class="face">
+    <div class="glasses"></div>
+    <div class="lens left"></div>
+    <div class="lens right"></div>
+    <div class="nose"></div>
+    <div class="mouth"></div>
+  </div>
+</div>
+
+<style>
+body{
+  margin:0;
+  /* display:grid; */
+  
+  justify-content: center;
+  height:100vh;
+  background:#0b3553;
+}
+.back,.mid,.front{
+  position:absolute;
+  width:300px;
+  height:400px;
+  border-radius:20px;
+}
+.back{
+  background:#654321;
+  right:100px;top:100px;
+}
+.mid{
+  background:#a3632d;
+  right:120px;top:80px;
+}
+.front{
+  background:#a3632d;
+  top:60px;
+  right:140px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+.face{
+  width:200px;
+  height:280px;
+  background:#b9b91b;
+  border-radius:100px;
+  position:relative;
+}
+
+.glasses{
+  position:absolute;
+  top:60px;left:0;right:0;
+  height:15px;
+  background:#000;
+}
+
+.lens{
+  width:80px;
+  height:60px;
+  background:#f9f9de;
+  border:5px solid #000;
+  border-radius:50%;
+  position:absolute;top:30px;
+}
+.left{
+  left:10px;
+}
+.right{
+  right:10px;
+}
+
+.nose{
+  position:absolute;
+  top:130px;left:50%;
+  transform:translateX(-50%);
+  width:0;height:0;
+  border-left:40px solid transparent;
+  border-right:40px solid transparent;
+  border-bottom:60px solid #000;
+}
+
+.mouth{
+  position:absolute;
+  bottom:30px;left:50%;
+  width:100px;height:50px;
+  border:10px solid #000;
+  border-top:none;
+  border-radius:0 0 100px 100px;
+  transform:translateX(-50%);
+}
+</style>
+
+
+</body>
+</html>
